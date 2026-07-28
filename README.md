@@ -43,3 +43,4 @@ npm run dev         # yoki yarn start
 
 
 Mana shunday qilib barchasini to‘liq va ixcham qilib yozib qo‘ydim. Yana yordam kerak bo‘lsa, bemalol yozing!
+# comfy-store
